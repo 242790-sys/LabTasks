@@ -1,0 +1,35 @@
+.about {
+  max-width: 1100px;
+  margin: 2rem auto 0;
+  padding: 1.5rem 1.25rem;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(20, 32, 46, 0.1);
+}
+
+.heading {
+  margin: 0 0 0.75rem;
+}
+
+.subheading {
+  margin: 1rem 0 0.25rem;
+}
+
+.greeting {
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.open {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  background-color: #dcfce7;
+  color: #15803d;
+  font-weight: 600;
+}
+
+.skills {
+  margin: 0;
+  padding-left: 1.25rem;
+}

@@ -1,0 +1,112 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: 1.25rem;
+  background-color: #ffffff;
+  border-radius: 14px;
+  border-top: 5px solid transparent;
+  box-shadow: 0 2px 6px rgba(20, 32, 46, 0.12);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+/* A pseudo-class: inline styles cannot express :hover (or :disabled, :focus),
+   so this is exactly where a CSS Module is the right tool. */
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 22px rgba(20, 32, 46, 0.18);
+}
+
+/* Conditional accent classes */
+.available {
+  border-top-color: #16a34a;
+}
+
+.unavailable {
+  border-top-color: #94a3b8;
+  background-color: #f6f8fa;
+}
+
+.name {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.role {
+  margin: 0;
+  color: #4b5b6b;
+}
+
+.status {
+  margin: 0.25rem 0 0;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.available .status {
+  color: #15803d;
+}
+
+.unavailable .status {
+  color: #64748b;
+}
+
+.levelTrack {
+  height: 8px;
+  margin-top: 0.4rem;
+  background-color: #e2e8f0;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+/* The width itself is set inline from the `level` prop. */
+.levelFill {
+  height: 100%;
+  border-radius: 999px;
+}
+
+.available .levelFill {
+  background-color: #16a34a;
+}
+
+.unavailable .levelFill {
+  background-color: #94a3b8;
+}
+
+.levelText {
+  margin: 0 0 0.4rem;
+  font-size: 0.8rem;
+  color: #5b6b7c;
+}
+
+.email {
+  margin: 0.4rem 0 0;
+  font-size: 0.9rem;
+  color: #3b4b5c;
+}
+
+.extra {
+  margin-top: 0.4rem;
+}
+
+.button {
+  align-self: flex-start;
+  margin-top: 0.6rem;
+  padding: 0.5rem 1.1rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #14202e;
+  color: #ffffff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.button:hover {
+  background-color: #2b4663;
+}
+
+.button:focus-visible {
+  outline: 3px solid #7aa7d6;
+  outline-offset: 2px;
+}
